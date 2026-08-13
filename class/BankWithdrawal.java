@@ -1,16 +1,13 @@
 class InsufficientFundsException extends Exception {
     public InsufficientFundsException(String message) {
-        super(message);
+        super("Error: " + message);
     }
 }
-
 class Bankaccount {
     private double balance;
-
     public Bankaccount(double initialBalance) {
         this.balance = initialBalance;
     }
-
     void withdraw(double amount) throws InsufficientFundsException {
         if (amount <= balance) {
             balance -= amount;
@@ -21,7 +18,6 @@ class Bankaccount {
             );
         }
     }
-
     double getBalance() {
         return balance;
     }
@@ -29,7 +25,6 @@ class Bankaccount {
 public class BankWithdrawal {
     public static void main(String[] args) {
         Bankaccount account = new Bankaccount(4000);
-
         try {
             account.withdraw(5000);   
         } catch (InsufficientFundsException e) {
