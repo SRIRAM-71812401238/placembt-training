@@ -2,6 +2,8 @@ import java.util.*;
 class setter{
     String MobileNum;
     String AccType;
+    String Accname;
+    double Balance;
 
     setter(String MobileNum, String AccType){
         this.MobileNum = MobileNum;
@@ -19,15 +21,15 @@ class setter{
         System.out.println("Mobile Number: " + MobileNum);
         System.out.println("Account Type: " + AccType);
     }
-    void setterdetails(String MobileNum, String AccType) {
-        this.MobileNum = MobileNum;
+    void setterdetails(String Name) {
+        this.Accname = Name;
     }
 }
 public class program6 {
     public static void main(String[] args) {
         setter s = new setter("", "");
         s.setDetails();
-        s.setterdetails("1234567890", "Savings");
+        s.setterdetails("John Doe");
         s.displayDetails();
     }
 }
