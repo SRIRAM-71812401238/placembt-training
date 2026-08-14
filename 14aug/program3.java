@@ -14,6 +14,7 @@ class Accdetails{
     }
 
     void getAccDetails() {
+        
         System.out.println("Account Number: " + AccNum);
         System.out.println("Account Holder Name: " + AccHolderName);
         System.out.println("Mobile Number: " + MobileNum);
@@ -30,6 +31,6 @@ public class program3 {
         c1.getAccDetails();
         c2.getAccDetails();
         c3.getAccDetails();
-        
+
     }
 }
